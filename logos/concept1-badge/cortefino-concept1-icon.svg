@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="c1i-title">
+  <title id="c1i-title">CorteFino — Badge Icon Mark</title>
+  <defs>
+    <style>
+      .p { fill: #7C1F1F; }
+      .a { fill: #D4A574; }
+      .w { fill: #FFFFFF; }
+    </style>
+  </defs>
+  <circle cx="40" cy="40" r="38" class="p"/>
+  <circle cx="40" cy="40" r="31" fill="none" stroke="#D4A574" stroke-width="1.5"/>
+  <path d="M28,25 A16,16 0 0,0 28,55 L32,51.5 A11,11 0 0,1 32,28.5 Z" class="w"/>
+  <rect x="34" y="37" width="18" height="3" rx="1.5" class="a"/>
+  <polygon points="52,37 60,40 52,43" class="a"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-labelledby="c3h-title">
+  <title id="c3h-title">CorteFino — The Professional Shield (Horizontal)</title>
+  <defs>
+    <style>
+      .cf-primary { fill: #7C1F1F; }
+      .cf-accent  { fill: #D4A574; }
+      .cf-text    { fill: #1A1A1A; font-family: 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; }
+      .cf-sub     { fill: #5A5A5A; font-family: 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Shield Shape -->
+  <path d="M40,6 L70,18 L70,44 Q70,62 40,74 Q10,62 10,44 L10,18 Z" class="cf-primary"/>
+  <!-- Inner shield outline -->
+  <path d="M40,13 L64,23 L64,43 Q64,57 40,67 Q16,57 16,43 L16,23 Z" fill="none" stroke="#D4A574" stroke-width="1.2"/>
+
+  <!-- "CF" monogram inside shield -->
+  <!-- C -->
+  <path d="M28,32 A9,9 0 0,0 28,48 L31,45.5 A5.5,5.5 0 0,1 31,34.5 Z" fill="#D4A574"/>
+  <!-- Knife blade -->
+  <rect x="32" y="38.5" width="16" height="2.5" rx="1.25" fill="#FFFFFF" opacity="0.9"/>
+  <polygon points="48,38.5 54,39.75 48,41" fill="#D4A574"/>
+
+  <!-- Wordmark -->
+  <text x="88" y="36" class="cf-text" font-size="24" font-weight="800" letter-spacing="-0.6">CorteFino</text>
+  <text x="89" y="55" class="cf-sub" font-size="9.5" font-weight="500" letter-spacing="4">PUNTO DE VENTA</text>
+  <!-- Gold divider line below name -->
+  <rect x="88" y="40" width="40" height="1.5" rx="0.75" class="cf-accent"/>
+</svg>

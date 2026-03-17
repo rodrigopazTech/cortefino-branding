@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+*.DS_Store
+
+# AI agent files (no subir al repo)
+.agent/
+.agents/
+skills-lock.json
+
+# Exports temporales
+*.png
+*.pdf
+exports/

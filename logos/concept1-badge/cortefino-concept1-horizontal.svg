@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-labelledby="c1h-title">
+  <title id="c1h-title">CorteFino — The Modern Badge (Horizontal)</title>
+  <defs>
+    <style>
+      .cf-primary { fill: #7C1F1F; }
+      .cf-accent  { fill: #D4A574; }
+      .cf-white   { fill: #FFFFFF; }
+      .cf-text    { fill: #1A1A1A; font-family: 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; }
+      .cf-sub     { fill: #5A5A5A; font-family: 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Icon: Circular badge with knife silhouette -->
+  <circle cx="40" cy="40" r="36" class="cf-primary"/>
+  <circle cx="40" cy="40" r="30" fill="none" stroke="#D4A574" stroke-width="1.5"/>
+
+  <!-- Stylized "CF" letterform in white -->
+  <!-- C shape -->
+  <path d="M30,28 A14,14 0 0,0 30,52 L33,49 A10,10 0 0,1 33,31 Z" class="cf-white"/>
+  <!-- Fine Cut line (the knife) -->
+  <rect x="34" y="37.5" width="16" height="2.5" rx="1.25" class="cf-accent"/>
+  <polygon points="50,37.5 56,38.75 50,40" class="cf-accent"/>
+
+  <!-- Wordmark -->
+  <text x="88" y="35" class="cf-text" font-size="22" font-weight="800" letter-spacing="-0.5">CorteFino</text>
+  <text x="88" y="52" class="cf-sub" font-size="10" font-weight="500" letter-spacing="3.5" text-transform="uppercase">PUNTO DE VENTA</text>
+
+  <!-- Accent underline under wordmark -->
+  <rect x="88" y="56" width="48" height="2" rx="1" class="cf-accent"/>
+</svg>

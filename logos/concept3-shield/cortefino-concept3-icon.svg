@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="c3i-title">
+  <title id="c3i-title">CorteFino — Shield Icon Mark</title>
+  <path d="M40,4 L72,18 L72,48 Q72,68 40,78 Q8,68 8,48 L8,18 Z" fill="#7C1F1F"/>
+  <path d="M40,12 L65,24 L65,47 Q65,63 40,71 Q15,63 15,47 L15,24 Z" fill="none" stroke="#D4A574" stroke-width="1.5"/>
+  <!-- C shape -->
+  <path d="M26,30 A13,13 0 0,0 26,50 L30,47 A8.5,8.5 0 0,1 30,33 Z" fill="#D4A574"/>
+  <!-- knife -->
+  <rect x="31" y="37.5" width="20" height="3" rx="1.5" fill="#FFFFFF" opacity="0.9"/>
+  <polygon points="51,37.5 58,40 51,43" fill="#D4A574"/>
+</svg>
